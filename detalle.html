@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Detalle Producto | El Rincón de las Mascotas</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header>
+  <div class="header-inner">
+    <a href="index.html" class="logo">🐾 El <span>Rincón</span> de las Mascotas</a>
+    <div class="search-bar"><input type="text" placeholder="Buscar productos..."><button>🔍</button></div>
+    <nav><ul>
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="catalogo.html" class="active">Catálogo</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+      <li><a href="carrito.html" class="btn-carrito">🛒 Carrito <span class="cart-count">0</span></a></li>
+    </ul></nav>
+  </div>
+</header>
+
+<div class="breadcrumb"><a href="index.html">Inicio</a><span>›</span><a href="catalogo.html">Catálogo</a><span>›</span> Pienso Premium Perro</div>
+
+<div class="section">
+  <div class="detalle-grid">
+    <div class="detalle-img">🦴</div>
+    <div class="detalle-info">
+      <span class="badge badge-oferta" style="margin-bottom:0.8rem;display:inline-block">🏷️ Oferta Especial</span>
+      <h1>Pienso Premium Perro</h1>
+      <p style="color:var(--gris);font-size:0.9rem;margin-bottom:0.5rem">SKU: PRM-001 · Categoría: Comida y Nutrición · Mascota: Perro</p>
+      <div class="detalle-precio">$24.99 <span style="font-size:1rem;color:var(--gris);text-decoration:line-through;font-weight:400">$32.99</span></div>
+      <p class="detalle-desc">Alimento seco de alta calidad para perros adultos de todas las razas. Formulado con proteínas de primera calidad, vitaminas y minerales esenciales para mantener a tu perro sano, activo y feliz. Sin conservantes artificiales ni colorantes. Disponible en presentación de 5 kg.</p>
+      <ul style="color:#555;margin-bottom:1.5rem;padding-left:1.2rem">
+        <li>✅ 30% proteína de pollo y res</li>
+        <li>✅ Omega 3 y 6 para piel y pelaje</li>
+        <li>✅ Sin gluten ni conservantes</li>
+        <li>✅ Presentación: 5 kg</li>
+      </ul>
+      <div class="cantidad-selector">
+        <label>Cantidad:</label>
+        <div class="cantidad-ctrl">
+          <button id="cant-menos">−</button>
+          <input type="number" id="cant-detalle" value="1" min="1">
+          <button id="cant-mas">+</button>
+        </div>
+      </div>
+      <div class="detalle-btns">
+        <button class="btn btn-primary" style="flex:1" onclick="agregarAlCarrito('p1','Pienso Premium Perro',24.99,'🦴')">🛒 Agregar al carrito</button>
+        <a href="catalogo.html" class="btn btn-outline">← Volver al catálogo</a>
+      </div>
+      <div class="sello-seguro" style="margin-top:1.2rem">🔒 Pago 100% seguro · Envío gratis desde $50</div>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a class="logo">🐾 El <span>Rincón</span> de las Mascotas</a>
+      <p>Tu tienda confiable. © 2026 Todos los derechos reservados.</p>
+    </div>
+    <div><h4>Navegación</h4><ul>
+      <li><a href="index.html">Inicio</a></li><li><a href="catalogo.html">Catálogo</a></li>
+      <li><a href="contacto.html">Contacto</a></li><li><a href="carrito.html">Carrito</a></li>
+    </ul></div>
+    <div><h4>Mi Cuenta</h4><ul><li><a href="#">Mis pedidos</a></li><li><a href="#">Favoritos</a></li></ul></div>
+    <div class="footer-contact"><h4>Contacto</h4><p>📧 info@rinconmascotas.com</p><p>📞 +57 XXX XXX XXXX</p></div>
+  </div>
+  <div class="footer-bottom">© 2026 El Rincón de las Mascotas.</div>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>

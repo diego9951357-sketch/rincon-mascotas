@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catálogo | El Rincón de las Mascotas</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header>
+  <div class="header-inner">
+    <a href="index.html" class="logo">🐾 El <span>Rincón</span> de las Mascotas</a>
+    <div class="search-bar">
+      <input type="text" placeholder="Buscar productos para tu mascota...">
+      <button>🔍</button>
+    </div>
+    <nav><ul>
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="catalogo.html" class="active">Catálogo</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+      <li><a href="carrito.html" class="btn-carrito">🛒 Carrito <span class="cart-count">0</span></a></li>
+    </ul></nav>
+  </div>
+</header>
+
+<div class="breadcrumb"><a href="index.html">Inicio</a><span>›</span> Catálogo de Productos</div>
+
+<div class="section">
+  <div class="section-title">
+    <h2>Catálogo de Productos</h2>
+    <p>Encuentra todo lo que tu mascota necesita</p>
+  </div>
+
+  <div class="filtros-bar">
+    <select id="filtro-cat" onchange="filtrarProductos()">
+      <option value="">📦 Categoría</option>
+      <option value="comida">🍖 Comida y Nutrición</option>
+      <option value="juguetes">🎾 Juguetes</option>
+      <option value="accesorios">🎀 Accesorios</option>
+      <option value="higiene">🛁 Higiene</option>
+      <option value="salud">💊 Salud y Cuidado</option>
+    </select>
+    <select id="filtro-precio" onchange="filtrarProductos()">
+      <option value="">💰 Precio</option>
+      <option value="menor20">Menos de $20</option>
+      <option value="20a50">$20 - $50</option>
+      <option value="mayor50">Más de $50</option>
+    </select>
+    <select id="filtro-mascota" onchange="filtrarProductos()">
+      <option value="">🐾 Mascota</option>
+      <option value="perro">🐶 Perro</option>
+      <option value="gato">🐱 Gato</option>
+      <option value="ave">🦜 Ave</option>
+      <option value="pez">🐠 Pez</option>
+    </select>
+    <button class="btn btn-primary" onclick="filtrarProductos()">Aplicar Filtros</button>
+    <button class="btn btn-outline" onclick="limpiarFiltros()">Limpiar</button>
+  </div>
+
+  <div class="resultados-info">
+    <span>Mostrando 1-12 de 48 productos</span>
+    <select style="padding:0.4rem 0.8rem;border-radius:8px;border:1.5px solid #ddd;font-family:'Nunito',sans-serif">
+      <option>Ordenar por: Relevancia</option>
+      <option>Precio: menor a mayor</option>
+      <option>Precio: mayor a menor</option>
+      <option>Novedades</option>
+    </select>
+  </div>
+
+  <div class="products-grid" id="products-grid">
+    <!-- Fila 1 -->
+    <div class="product-col"><div class="product-card" data-categoria="comida" data-mascota="perro" data-precio="24.99">
+      <div class="card-img">🦴<span class="badge badge-oferta">Oferta</span></div>
+      <div class="card-body"><h3>Pienso Premium Perro</h3><p class="categoria">Comida · Perro</p><p class="precio">$24.99</p>
+        <a href="detalle.html?id=p1" class="btn btn-outline" style="width:100%;justify-content:center;margin-bottom:0.4rem">Ver detalle</a>
+        <button class="btn btn-primary" onclick="agregarAlCarrito('p1','Pienso Premium Perro',24.99,'🦴')">+ Agregar</button></div>
+    </div></div>
+    <div class="product-col"><div class="product-card" data-categoria="juguetes" data-mascota="perro" data-precio="12.99">
+      <div class="card-img">🎾<span class="badge badge-nuevo">Nuevo</span></div>
+      <div class="card-body"><h3>Juguete Interactivo</h3><p class="categoria">Juguetes · Perro</p><p class="precio">$12.99</p>
+        <a href="detalle.html?id=p2" class="btn btn-outline" style="width:100%;justify-content:center;margin-bottom:0.4rem">Ver detalle</a>
+        <button class="btn btn-primary" onclick="agregarAlCarrito('p2','Juguete Interactivo',12.99,'🎾')">+ Agregar</button></div>
+    </div></div>
+    <div class="product-col"><div class="product-card" data-categoria="accesorios" data-mascota="gato" data-precio="39.99">
+      <div class="card-img">😺<span class="badge badge-oferta">Oferta</span></div>
+      <div class="card-body"><h3>Cama Acolchada Gato</h3><p class="categoria">Accesorios · Gato</p><p class="precio">$39.99</p>
+        <a href="detalle.html?id=p3" class="btn btn-outline" style="width:100%;justify-content:center;margin-bottom:0.4rem">Ver detalle</a>
+        <button class="btn btn-primary" onclick="agregarAlCarrito('p3','Cama Acolchada Gato',39.99,'😺')">+ Agregar</button></div>
+    </div></div>
+    <div class="product-col"><div class="product-card" data-categoria="accesorios" data-mascota="perro" data-precio="8.99">
+      <div class="card-img">🦮</div>
+      <div class="card-body"><h3>Collar Ajustable</h3><p class="categoria">Accesorios · Perro</p><p class="precio">$8.99</p>
+        <a href="detalle.html?id=p4" class="btn btn-outline" style="width:100%;justify-content:center;margin-bottom:0.4rem">Ver detalle</a>
+        <button class="btn btn-primary" onclick="agregarAlCarrito('p4','Collar Ajustable',8.99,'🦮')">+ Agregar</button></div>
+    </div></div>
+    <div class="product-col"><div class="product-card" data-categoria="higiene" data-mascota="gato" data-precio="15.99">
+      <div class="card-img">🐟<span class="badge badge-nuevo">Nuevo</span></div>
+      <div class="card-body"><h3>Arena para Gatos</h3><p class="categoria">Higiene · Gato</p><p class="precio">$15.99</p>
+        <a href="detalle.html?id=p5" class="btn btn-outline" style="width:100%;justify-content:center;margin-bottom:0.4rem">Ver detalle</a>
+        <button class="btn btn-primary" onclick="agregarAlCarrito('p5','Arena para Gatos',15.99,'🐟')">+ Agregar</button></div>
+    </div></div>
+    <div class="product-col"><div class="product-card" data-categoria="accesorios" data-mascota="gato" data-precio="29.99">
+      <div class="card-img">✂️</div>
+      <div class="card-body"><h3>Rascador Gato</h3><p class="categoria">Accesorios · Gato</p><p class="precio">$29.99</p>
+        <a href="detalle.html?id=p6" class="btn btn-outline" style="width:100%;justify-content:center;margin-bottom:0.4rem">Ver detalle</a>
+        <button class="btn btn-primary" onclick="agregarAlCarrito('p6','Rascador Gato',29.99,'✂️')">+ Agregar</button></div>
+    </div></div>
+    <div class="product-col"><div class="product-card" data-categoria="comida" data-mascota="gato" data-precio="18.99">
+      <div class="card-img">🐈</div>
+      <div class="card-body"><h3>Comida Húmeda Gato</h3><p class="categoria">Comida · Gato</p><p class="precio">$18.99</p>
+        <a href="detalle.html?id=p7" class="btn btn-outline" style="width:100%;justify-content:center;margin-bottom:0.4rem">Ver detalle</a>
+        <button class="btn btn-primary" onclick="agregarAlCarrito('p7','Comida Húmeda Gato',18.99,'🐈')">+ Agregar</button></div>
+    </div></div>
+    <div class="product-col"><div class="product-card" data-categoria="juguetes" data-mascota="gato" data-precio="6.99">
+      <div class="card-img">🏓</div>
+      <div class="card-body"><h3>Pelota de Tenis</h3><p class="categoria">Juguetes · Perro</p><p class="precio">$6.99</p>
+        <a href="detalle.html?id=p8" class="btn btn-outline" style="width:100%;justify-content:center;margin-bottom:0.4rem">Ver detalle</a>
+        <button class="btn btn-primary" onclick="agregarAlCarrito('p8','Pelota de Tenis',6.99,'🏓')">+ Agregar</button></div>
+    </div></div>
+    <div class="product-col"><div class="product-card" data-categoria="accesorios" data-mascota="gato" data-precio="45.99">
+      <div class="card-img">🏠<span class="badge badge-nuevo">Nuevo</span></div>
+      <div class="card-body"><h3>Transportadora</h3><p class="categoria">Accesorios · Gato</p><p class="precio">$45.99</p>
+        <a href="detalle.html?id=p9" class="btn btn-outline" style="width:100%;justify-content:center;margin-bottom:0.4rem">Ver detalle</a>
+        <button class="btn btn-primary" onclick="agregarAlCarrito('p9','Transportadora',45.99,'🏠')">+ Agregar</button></div>
+    </div></div>
+    <div class="product-col"><div class="product-card" data-categoria="salud" data-mascota="perro" data-precio="11.99">
+      <div class="card-img">💊</div>
+      <div class="card-body"><h3>Champi Mascotas</h3><p class="categoria">Higiene · Perro</p><p class="precio">$11.99</p>
+        <a href="detalle.html?id=p10" class="btn btn-outline" style="width:100%;justify-content:center;margin-bottom:0.4rem">Ver detalle</a>
+        <button class="btn btn-primary" onclick="agregarAlCarrito('p10','Champi Mascotas',11.99,'💊')">+ Agregar</button></div>
+    </div></div>
+    <div class="product-col"><div class="product-card" data-categoria="salud" data-mascota="perro" data-precio="22.99">
+      <div class="card-img">🧴<span class="badge badge-oferta">Oferta</span></div>
+      <div class="card-body"><h3>Vitaminas Perro</h3><p class="categoria">Salud · Perro</p><p class="precio">$22.99</p>
+        <a href="detalle.html?id=p11" class="btn btn-outline" style="width:100%;justify-content:center;margin-bottom:0.4rem">Ver detalle</a>
+        <button class="btn btn-primary" onclick="agregarAlCarrito('p11','Vitaminas Perro',22.99,'🧴')">+ Agregar</button></div>
+    </div></div>
+    <div class="product-col"><div class="product-card" data-categoria="accesorios" data-mascota="perro" data-precio="19.99">
+      <div class="card-img">🦮</div>
+      <div class="card-body"><h3>Correa Retráctil</h3><p class="categoria">Accesorios · Perro</p><p class="precio">$19.99</p>
+        <a href="detalle.html?id=p12" class="btn btn-outline" style="width:100%;justify-content:center;margin-bottom:0.4rem">Ver detalle</a>
+        <button class="btn btn-primary" onclick="agregarAlCarrito('p12','Correa Retráctil',19.99,'🦮')">+ Agregar</button></div>
+    </div></div>
+  </div>
+
+  <div class="paginacion">
+    <button onclick="location.href='#'">←</button>
+    <button class="active">1</button>
+    <button>2</button>
+    <button>3</button>
+    <button>...</button>
+    <button>8</button>
+    <button onclick="location.href='#'">→</button>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a class="logo">🐾 El <span>Rincón</span> de las Mascotas</a>
+      <p>Tu tienda confiable para el cuidado de las mascotas. © 2026 Todos los derechos reservados.</p>
+    </div>
+    <div><h4>Navegación</h4><ul>
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="catalogo.html">Catálogo</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+      <li><a href="carrito.html">Mi Carrito</a></li>
+    </ul></div>
+    <div><h4>Mi Cuenta</h4><ul>
+      <li><a href="#">Mis pedidos</a></li>
+      <li><a href="#">Mis datos</a></li>
+      <li><a href="#">Favoritos</a></li>
+    </ul></div>
+    <div class="footer-contact"><h4>Contacto</h4>
+      <p>📧 info@rinconmascotas.com</p>
+      <p>📞 +57 XXX XXX XXXX</p>
+    </div>
+  </div>
+  <div class="footer-bottom">© 2026 El Rincón de las Mascotas.</div>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>

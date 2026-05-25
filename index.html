@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>El Rincón de las Mascotas | Tienda Online Colombia</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="header-inner">
+    <a href="index.html" class="logo">🐾 El <span>Rincón</span> de las Mascotas</a>
+    <div class="search-bar">
+      <input type="text" placeholder="Buscar productos para tu mascota...">
+      <button>🔍</button>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html" class="active">Inicio</a></li>
+        <li><a href="catalogo.html">Catálogo</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        <li><a href="carrito.html" class="btn-carrito">🛒 Carrito <span class="cart-count">0</span></a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-inner">
+    <h1>Todo lo que tu mascota<br>necesita, en un <span>solo lugar</span></h1>
+    <p>Alimentación, juguetes, accesorios y mucho más. Envío gratis en pedidos mayores a $50.</p>
+    <div class="hero-btns">
+      <a href="catalogo.html" class="btn btn-naranja">Ver Catálogo →</a>
+      <a href="catalogo.html?cat=ofertas" class="btn btn-outline" style="border-color:white;color:white;">Ver Ofertas</a>
+    </div>
+  </div>
+</section>
+
+<!-- CATEGORÍAS -->
+<div class="section">
+  <div style="overflow-x:auto;">
+    <div class="categorias-strip">
+      <button class="cat-btn active" onclick="location.href='catalogo.html'">🛒 Todos</button>
+      <button class="cat-btn" onclick="location.href='catalogo.html?cat=comida'">🍖 Comida y Nutrición</button>
+      <button class="cat-btn" onclick="location.href='catalogo.html?cat=juguetes'">🎾 Juguetes</button>
+      <button class="cat-btn" onclick="location.href='catalogo.html?cat=accesorios'">🎀 Accesorios</button>
+      <button class="cat-btn" onclick="location.href='catalogo.html?cat=higiene'">🛁 Higiene</button>
+      <button class="cat-btn" onclick="location.href='catalogo.html?cat=salud'">💊 Salud y Cuidado</button>
+    </div>
+  </div>
+
+  <!-- PRODUCTOS DESTACADOS -->
+  <div class="section-title" style="margin-top:2.5rem">
+    <h2>Productos Destacados</h2>
+    <p>Lo más vendido esta semana para tus compañeros</p>
+  </div>
+
+  <div class="products-grid">
+    <div class="product-col">
+      <div class="product-card" data-categoria="comida" data-mascota="perro" data-precio="24.99">
+        <div class="card-img">🦴 <span class="badge badge-oferta">Oferta</span></div>
+        <div class="card-body">
+          <h3>Pienso Premium Perro</h3>
+          <p class="categoria">Comida · Perro</p>
+          <p class="precio">$24.99</p>
+          <button class="btn btn-primary" onclick="agregarAlCarrito('p1','Pienso Premium Perro',24.99,'🦴')">+ Agregar al carrito</button>
+        </div>
+      </div>
+    </div>
+    <div class="product-col">
+      <div class="product-card" data-categoria="juguetes" data-mascota="perro" data-precio="12.99">
+        <div class="card-img">🎾 <span class="badge badge-nuevo">Nuevo</span></div>
+        <div class="card-body">
+          <h3>Juguete Interactivo</h3>
+          <p class="categoria">Juguetes · Perro</p>
+          <p class="precio">$12.99</p>
+          <button class="btn btn-primary" onclick="agregarAlCarrito('p2','Juguete Interactivo',12.99,'🎾')">+ Agregar al carrito</button>
+        </div>
+      </div>
+    </div>
+    <div class="product-col">
+      <div class="product-card" data-categoria="accesorios" data-mascota="gato" data-precio="39.99">
+        <div class="card-img">😺 <span class="badge badge-oferta">Oferta</span></div>
+        <div class="card-body">
+          <h3>Cama Acolchada Gato</h3>
+          <p class="categoria">Accesorios · Gato</p>
+          <p class="precio">$39.99</p>
+          <button class="btn btn-primary" onclick="agregarAlCarrito('p3','Cama Acolchada Gato',39.99,'😺')">+ Agregar al carrito</button>
+        </div>
+      </div>
+    </div>
+    <div class="product-col">
+      <div class="product-card" data-categoria="accesorios" data-mascota="perro" data-precio="8.99">
+        <div class="card-img">🦮</div>
+        <div class="card-body">
+          <h3>Collar Ajustable</h3>
+          <p class="categoria">Accesorios · Perro</p>
+          <p class="precio">$8.99</p>
+          <button class="btn btn-primary" onclick="agregarAlCarrito('p4','Collar Ajustable',8.99,'🦮')">+ Agregar al carrito</button>
+        </div>
+      </div>
+    </div>
+    <div class="product-col">
+      <div class="product-card" data-categoria="comida" data-mascota="gato" data-precio="15.99">
+        <div class="card-img">🐟 <span class="badge badge-nuevo">Nuevo</span></div>
+        <div class="card-body">
+          <h3>Arena para Gatos</h3>
+          <p class="categoria">Higiene · Gato</p>
+          <p class="precio">$15.99</p>
+          <button class="btn btn-primary" onclick="agregarAlCarrito('p5','Arena para Gatos',15.99,'🐟')">+ Agregar al carrito</button>
+        </div>
+      </div>
+    </div>
+    <div class="product-col">
+      <div class="product-card" data-categoria="higiene" data-mascota="gato" data-precio="29.99">
+        <div class="card-img">✂️</div>
+        <div class="card-body">
+          <h3>Rascador Gato</h3>
+          <p class="categoria">Accesorios · Gato</p>
+          <p class="precio">$29.99</p>
+          <button class="btn btn-primary" onclick="agregarAlCarrito('p6','Rascador Gato',29.99,'✂️')">+ Agregar al carrito</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div style="text-align:center;margin-top:2rem;">
+    <a href="catalogo.html" class="btn btn-secondary">Ver todos los productos →</a>
+  </div>
+
+  <!-- BENEFICIOS -->
+  <div class="benefits" style="margin-top:3rem">
+    <div class="benefit-item">
+      <div class="icon">🚚</div>
+      <h4>Envío Gratis</h4>
+      <p>En compras mayores a $50</p>
+    </div>
+    <div class="benefit-item">
+      <div class="icon">🔒</div>
+      <h4>Pago Seguro</h4>
+      <p>Transacciones 100% seguras</p>
+    </div>
+    <div class="benefit-item">
+      <div class="icon">⭐</div>
+      <h4>Calidad Garantizada</h4>
+      <p>Productos seleccionados</p>
+    </div>
+    <div class="benefit-item">
+      <div class="icon">📞</div>
+      <h4>Atención 24/7</h4>
+      <p>Siempre aquí para ayudarte</p>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a class="logo">🐾 El <span>Rincón</span> de las Mascotas</a>
+      <p>Tu tienda confiable para el cuidado de las mascotas. © 2026 Todos los derechos reservados.</p>
+      <div class="footer-social">
+        <a href="#" class="fb">f</a>
+        <a href="#" class="ig">ig</a>
+        <a href="#" class="tw">tw</a>
+      </div>
+    </div>
+    <div>
+      <h4>Navegación</h4>
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="catalogo.html">Catálogo</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        <li><a href="carrito.html">Mi Carrito</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Categorías</h4>
+      <ul>
+        <li><a href="catalogo.html">Comida y Nutrición</a></li>
+        <li><a href="catalogo.html">Juguetes</a></li>
+        <li><a href="catalogo.html">Accesorios</a></li>
+        <li><a href="catalogo.html">Higiene</a></li>
+      </ul>
+    </div>
+    <div class="footer-contact">
+      <h4>Contacto</h4>
+      <p>📧 info@rinconmascotas.com</p>
+      <p>📞 +57 XXX XXX XXXX</p>
+      <p>📍 Calle Principal 123, Bogotá</p>
+      <p>🕐 Lun-Vie 9:00 - 18:00</p>
+    </div>
+  </div>
+  <div class="footer-bottom">© 2026 El Rincón de las Mascotas. Todos los derechos reservados.</div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

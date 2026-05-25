@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto | El Rincón de las Mascotas</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header>
+  <div class="header-inner">
+    <a href="index.html" class="logo">🐾 El <span>Rincón</span> de las Mascotas</a>
+    <div class="search-bar"><input type="text" placeholder="Buscar productos..."><button>🔍</button></div>
+    <nav><ul>
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="catalogo.html">Catálogo</a></li>
+      <li><a href="contacto.html" class="active">Contacto</a></li>
+      <li><a href="carrito.html" class="btn-carrito">🛒 Carrito <span class="cart-count">0</span></a></li>
+    </ul></nav>
+  </div>
+</header>
+
+<div class="breadcrumb"><a href="index.html">Inicio</a><span>›</span> Contáctanos</div>
+
+<div class="section">
+  <div class="section-title">
+    <h2>🐾 Contáctanos</h2>
+    <p>Estamos aquí para ayudarte con todo lo que necesites</p>
+  </div>
+
+  <div class="info-cards">
+    <div class="info-card"><span class="ic-icon">📞</span><div><h4>Teléfono</h4><p>+57 XXX XXX XXXX</p><p>Lun-Vie 9:00 - 18:00</p></div></div>
+    <div class="info-card"><span class="ic-icon">📧</span><div><h4>Email</h4><p>info@rinconmascotas.com</p><p>Respuesta en 24h</p></div></div>
+    <div class="info-card"><span class="ic-icon">📍</span><div><h4>Dirección</h4><p>Calle Principal 123</p><p>Bogotá, Colombia</p></div></div>
+    <div class="info-card"><span class="ic-icon">🕐</span><div><h4>Horarios</h4><p>Lun-Vie: 9:00 - 18:00</p><p>Sáb: 9:00 - 14:00</p></div></div>
+  </div>
+
+  <div class="contacto-grid">
+    <form class="form-contacto" id="form-contacto">
+      <h3>📩 Envíanos un Mensaje</h3>
+      <div class="form-row">
+        <input type="text" placeholder="Nombre *" required>
+        <input type="text" placeholder="Apellidos *" required>
+      </div>
+      <div class="form-row">
+        <input type="email" placeholder="Correo electrónico *" required>
+        <input type="tel" placeholder="Teléfono">
+      </div>
+      <select required>
+        <option value="">Asunto *</option>
+        <option>Consulta sobre productos</option>
+        <option>Estado de mi pedido</option>
+        <option>Devoluciones y cambios</option>
+        <option>Información de envíos</option>
+        <option>Otro</option>
+      </select>
+      <textarea placeholder="Escribe tu mensaje aquí..." required></textarea>
+      <div class="checkbox-group">
+        <input type="checkbox" id="acepta-privacidad" required>
+        <label for="acepta-privacidad">Acepto la <a href="#" style="color:var(--verde-dark);font-weight:700">Política de Privacidad</a> y el tratamiento de mis datos</label>
+      </div>
+      <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;padding:0.8rem">📨 Enviar Mensaje</button>
+    </form>
+
+    <div>
+      <div class="mapa-placeholder">
+        <span class="pin">📍</span>
+        <strong>Nuestra Ubicación</strong>
+        <span style="font-size:0.85rem;font-weight:400;color:var(--gris)">Calle Principal 123, Bogotá</span>
+      </div>
+      <div class="redes-btns" style="margin-top:1.5rem">
+        <button class="red-btn fb" onclick="window.open('#')">f Facebook<br><small>@RinconMascotas</small></button>
+        <button class="red-btn ig" onclick="window.open('#')">📷 Instagram<br><small>@rinconmascotas</small></button>
+        <button class="red-btn tw" onclick="window.open('#')">🐦 Twitter<br><small>@rinconmascotas</small></button>
+      </div>
+      <div style="background:var(--verde-light);border-radius:var(--radio);padding:1.2rem;margin-top:1.5rem">
+        <h4 style="color:var(--verde-dark);margin-bottom:0.5rem">🐾 ¡Únete a nuestra comunidad!</h4>
+        <p style="font-size:0.88rem;color:#555">Comparte fotos de tus mascotas y obtén descuentos exclusivos cada mes.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand"><a class="logo">🐾 El <span>Rincón</span> de las Mascotas</a><p>Tu tienda confiable para el cuidado de las mascotas. © 2026 Todos los derechos reservados.</p>
+      <div class="footer-social"><a href="#" class="fb">f</a><a href="#" class="ig">ig</a><a href="#" class="tw">tw</a></div>
+    </div>
+    <div><h4>Navegación</h4><ul>
+      <li><a href="index.html">Inicio</a></li><li><a href="catalogo.html">Catálogo</a></li>
+      <li><a href="contacto.html">Contacto</a></li><li><a href="carrito.html">Carrito</a></li>
+    </ul></div>
+    <div><h4>Mi Cuenta</h4><ul><li><a href="#">Mis pedidos</a></li><li><a href="#">Favoritos</a></li></ul></div>
+    <div class="footer-contact"><h4>Contacto</h4><p>📧 info@rinconmascotas.com</p><p>📞 +57 XXX XXX XXXX</p><p>📍 Calle Principal 123, Bogotá</p></div>
+  </div>
+  <div class="footer-bottom">© 2026 El Rincón de las Mascotas. Todos los derechos reservados.</div>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>
